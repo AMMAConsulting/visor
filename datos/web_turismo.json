@@ -7607,10 +7607,10 @@
   },
   {
    "titulo": "Mercadillo de Las Chapas",
-   "lat": 36.496855,
-   "lon": -4.78074,
+   "lat": 36.5141265299041,
+   "lon": -4.76753564582738,
    "articulo": "387",
-   "direccion": "Pinar de Elviria. Calle Pinsapo. Las Chapas. Marbella",
+   "direccion": "Avda. de España 29604 Las Chapas. Marbella",
    "etiqueta": "Mercadillos y Mercados",
    "imagen": "https://turismo.marbella.es/images/media/articles/vive/compras/mercados-de-abastos-y-mercadillos/387_mercadillo-de-las-chapas-viern_introfull.jpg",
    "seccion": "vive",
@@ -14095,7 +14095,7 @@
    "distintivos_web": [
     "Admite mascotas"
    ],
-   "longitud_m": 1867
+   "longitud_m": 1898
   },
   {
    "titulo": "Río Verde",
@@ -14113,7 +14113,7 @@
    "distintivos_web": [
     "Q de calidad"
    ],
-   "longitud_m": 1710
+   "longitud_m": 1733
   },
   {
    "titulo": "Real de Zaragoza",
@@ -14132,7 +14132,7 @@
     "Q de calidad",
     "Baño asistido"
    ],
-   "longitud_m": 2280
+   "longitud_m": 2311
   },
   {
    "titulo": "Puerto Banús - Levante",
@@ -14148,7 +14148,7 @@
    "pagina_titulo": "Playas",
    "ficha_url": "https://turismo.marbella.es/vive/mar/playas/puerto-banus.html",
    "distintivos_web": [],
-   "longitud_m": 2937
+   "longitud_m": 2975
   },
   {
    "titulo": "Nueva Andalucía",
@@ -14170,7 +14170,7 @@
     "Moragas",
     "Baño asistido"
    ],
-   "longitud_m": 2451
+   "longitud_m": 2473
   },
   {
    "titulo": "Nagüeles",
@@ -14189,7 +14189,7 @@
     "Bandera azul",
     "Q de calidad"
    ],
-   "longitud_m": 2415
+   "longitud_m": 2448
   },
   {
    "titulo": "Linda Vista",
@@ -14205,7 +14205,7 @@
    "pagina_titulo": "Playas",
    "ficha_url": "https://turismo.marbella.es/vive/mar/playas/linda-vista.html",
    "distintivos_web": [],
-   "longitud_m": 1608
+   "longitud_m": 1626
   },
   {
    "titulo": "Las Chapas",
@@ -14223,7 +14223,7 @@
    "distintivos_web": [
     "Moragas"
    ],
-   "longitud_m": 1994
+   "longitud_m": 2021
   },
   {
    "titulo": "Las Cañas",
@@ -14239,7 +14239,7 @@
    "pagina_titulo": "Playas",
    "ficha_url": "https://turismo.marbella.es/vive/mar/playas/las-canas.html",
    "distintivos_web": [],
-   "longitud_m": 1624
+   "longitud_m": 1640
   },
   {
    "titulo": "Las Adelfas - Los Monteros",
@@ -14258,7 +14258,7 @@
     "Bandera azul",
     "Q de calidad"
    ],
-   "longitud_m": 1576
+   "longitud_m": 1597
   },
   {
    "titulo": "La Víbora",
@@ -14277,7 +14277,7 @@
     "Q de calidad",
     "Moragas"
    ],
-   "longitud_m": 1459
+   "longitud_m": 1475
   },
   {
    "titulo": "La Venus",
@@ -14296,7 +14296,7 @@
     "Bandera azul",
     "Q de calidad"
    ],
-   "longitud_m": 2159
+   "longitud_m": 2181
   },
   {
    "titulo": "La Salida",
@@ -14317,7 +14317,7 @@
     "Baño asistido",
     "accesibilidad"
    ],
-   "longitud_m": 1721
+   "longitud_m": 1749
   },
   {
    "titulo": "La Fontanilla",
@@ -14337,7 +14337,7 @@
     "Q de calidad",
     "Baño asistido"
    ],
-   "longitud_m": 2582
+   "longitud_m": 2614
   },
   {
    "titulo": "La Bajadilla",
@@ -14358,7 +14358,7 @@
     "Accesible",
     "Baño asistido"
    ],
-   "longitud_m": 2591
+   "longitud_m": 2618
   },
   {
    "titulo": "Guadalmina",
@@ -14377,7 +14377,7 @@
     "Bandera azul",
     "Q de calidad"
    ],
-   "longitud_m": 2735
+   "longitud_m": 2755
   },
   {
    "titulo": "El Realejo",
@@ -14395,7 +14395,7 @@
    "distintivos_web": [
     "Q de calidad"
    ],
-   "longitud_m": 1405
+   "longitud_m": 1421
   },
   {
    "titulo": "El Pinillo",
@@ -14413,7 +14413,7 @@
    "distintivos_web": [
     "Admite mascotas"
    ],
-   "longitud_m": 3826
+   "longitud_m": 3855
   },
   {
    "titulo": "El Faro",
@@ -14434,7 +14434,7 @@
     "Accesible",
     "Baño asistido"
    ],
-   "longitud_m": 2939
+   "longitud_m": 2966
   },
   {
    "titulo": "El Cable",
@@ -14454,7 +14454,7 @@
     "Q de calidad",
     "Moragas"
    ],
-   "longitud_m": 2289
+   "longitud_m": 2316
   },
   {
    "titulo": "El Ancón",
@@ -14470,7 +14470,7 @@
    "pagina_titulo": "Playas",
    "ficha_url": "https://turismo.marbella.es/vive/mar/playas/el-ancon.html",
    "distintivos_web": [],
-   "longitud_m": 1832
+   "longitud_m": 1846
   },
   {
    "titulo": "El Alicate",
@@ -14486,7 +14486,7 @@
    "pagina_titulo": "Playas",
    "ficha_url": "https://turismo.marbella.es/vive/mar/playas/el-alicate.html",
    "distintivos_web": [],
-   "longitud_m": 1494
+   "longitud_m": 1516
   },
   {
    "titulo": "Cortijo Blanco",
@@ -14504,7 +14504,7 @@
    "distintivos_web": [
     "Admite mascotas"
    ],
-   "longitud_m": 1906
+   "longitud_m": 1934
   },
   {
    "titulo": "Casablanca",
@@ -14523,7 +14523,7 @@
     "Bandera azul",
     "Q de calidad"
    ],
-   "longitud_m": 3000
+   "longitud_m": 3021
   },
   {
    "titulo": "Calahonda",
@@ -14539,7 +14539,7 @@
    "pagina_titulo": "Playas",
    "ficha_url": "https://turismo.marbella.es/vive/mar/playas/calahonda.html",
    "distintivos_web": [],
-   "longitud_m": 1205
+   "longitud_m": 1224
   },
   {
    "titulo": "Artola / Cabopino",
@@ -14555,7 +14555,7 @@
    "pagina_titulo": "Playas",
    "ficha_url": "https://turismo.marbella.es/vive/mar/playas/calahonda-2.html",
    "distintivos_web": [],
-   "longitud_m": 1127
+   "longitud_m": 1159
   },
   {
    "titulo": "Puerto Virgen del Carmen (Puerto deportivo de Marbella)",
@@ -14608,19 +14608,6 @@
    "categoria": "mar",
    "pagina": "/vive/mar/puertos.html",
    "pagina_titulo": "Puertos"
-  },
-  {
-   "titulo": "The Point",
-   "lat": 36.507247,
-   "lon": -4.855881,
-   "articulo": "2501",
-   "direccion": "A-7, km 1041 Playa El Pinillo - 29603 Marbella",
-   "etiqueta": "Clubs de playa",
-   "imagen": "https://turismo.marbella.es/images/media/articles/vive/mar/clubs-de-playa/2501_the-point_introfull.jpg",
-   "seccion": "vive",
-   "categoria": "mar",
-   "pagina": "/vive/mar/clubs-de-playa.html",
-   "pagina_titulo": "Clubs de playa"
   },
   {
    "titulo": "Salvaje SLVJ Marbella",
@@ -14799,6 +14786,19 @@
    "direccion": "Bodas Urbanización Coral Beach, N-340, km 176, 29602 Marbella",
    "etiqueta": "Clubs de playa",
    "imagen": "https://turismo.marbella.es/images/media/articles/vive/mar/clubs-de-playa/chambao_chiringuito.jpg",
+   "seccion": "vive",
+   "categoria": "mar",
+   "pagina": "/vive/mar/clubs-de-playa.html",
+   "pagina_titulo": "Clubs de playa"
+  },
+  {
+   "titulo": "Beach Club & Restaurant Marbella - The Point",
+   "lat": 36.507247,
+   "lon": -4.855881,
+   "articulo": "2501",
+   "direccion": "Carretera A-7, Km 184,5, 29603 Marbella (Málaga), Playa del Pinillo.",
+   "etiqueta": "Clubs de playa",
+   "imagen": "https://turismo.marbella.es/images/media/articles/vive/mar/clubs-de-playa/2501_the-point_introfull.jpg",
    "seccion": "vive",
    "categoria": "mar",
    "pagina": "/vive/mar/clubs-de-playa.html",

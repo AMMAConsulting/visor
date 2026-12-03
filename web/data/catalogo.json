@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-25",
+ "generado": "2026-12-03",
  "grupos": [
   {
    "id": "mar",
@@ -748,7 +748,7 @@
      "id": "apartamentos_turisticos",
      "titulo": "Apartamentos turísticos",
      "icono": null,
-     "n": 81,
+     "n": 87,
      "sin_ubicacion": 0,
      "geometria": "punto",
      "fuente": null,
@@ -809,7 +809,7 @@
      "id": "at_2",
      "titulo": "AT 2 llaves",
      "icono": "at_2",
-     "n": 47,
+     "n": 48,
      "sin_ubicacion": 0,
      "geometria": "punto",
      "fuente": "turismo.marbella.es; Registro de Turismo de Andalucía (OpenRTA)",
@@ -830,7 +830,7 @@
      "id": "at_1",
      "titulo": "AT 1 llave",
      "icono": "at_1",
-     "n": 25,
+     "n": 30,
      "sin_ubicacion": 0,
      "geometria": "punto",
      "fuente": "turismo.marbella.es; Registro de Turismo de Andalucía (OpenRTA)",

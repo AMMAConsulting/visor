@@ -1,6 +1,6 @@
 # Cobertura de la web de turismo en el visor
 
-Generado el 2026-11-25 a partir de 1601 entradas de turismo.marbella.es (1507 recursos distintos).
+Generado el 2026-12-03 a partir de 1601 entradas de turismo.marbella.es (1507 recursos distintos).
 
 | Página de la web | Recursos | Capa · subcapa del visor | Sin ubicación |
 |---|---:|---|---:|
