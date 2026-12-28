@@ -16,7 +16,7 @@ WEBR = json.load(open(os.path.join(RAIZ, "datos", "web_turismo.json"), encoding=
 G = {g["id"]: g for g in CAT["grupos"]}
 S = {s["id"]: s for g in CAT["grupos"] for s in g["subcapas"]}
 SALIDA = os.path.join(RAIZ, "Visor de Turismo SITMA - Estructura de capas y subcapas (formato AMMA).docx")
-URL = "https://josehino.github.io/visor/"
+URL = "https://ammaconsulting.github.io/visor/"
 N = lambda x: f"{x:,}".replace(",", ".")
 total_sub = sum(len(g["subcapas"]) for g in CAT["grupos"])
 sub_web = sum(1 for s in S.values() if not s["complementaria"])

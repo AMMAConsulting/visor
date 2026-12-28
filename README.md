@@ -2,7 +2,7 @@
 
 Visor de AMMA Consulting con los recursos de Marbella sobre ortofoto PNOA: 15 capas y 111 subcapas.
 
-Web: https://josehino.github.io/visor/
+Web: https://ammaconsulting.github.io/visor/
 
 Las capas y subcapas siguen el directorio de recursos de turismo.marbella.es (Mar, Golf, Gastronomía,
 Alojamientos, Naturaleza, Compras, Cultura, Deporte, Salud y bienestar, Ocio, Viajar con mascotas, Servicios
