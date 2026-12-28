@@ -4135,6 +4135,19 @@
    "pagina_titulo": "Alquiler de Barcos"
   },
   {
+   "titulo": "Sea Soul Marbella",
+   "lat": 36.5072066110022,
+   "lon": -4.8747448323333815,
+   "articulo": "8506",
+   "direccion": "Puerto Deportivo Marina La Bajadilla, en Marbella",
+   "etiqueta": "Alquiler de Barcos",
+   "imagen": "https://turismo.marbella.es/images/media/articles/servicios/empresas-de-servicios-turisticos/alquiler-de-barcos/velero_marbella.png",
+   "seccion": "servicios",
+   "categoria": "servicios-turisticos",
+   "pagina": "/servicios/servicios-turisticos/alquiler-de-barcos.html",
+   "pagina_titulo": "Alquiler de Barcos"
+  },
+  {
    "titulo": "Sailing Me",
    "lat": 36.487494929502766,
    "lon": -4.952368217197286,
@@ -5539,19 +5552,6 @@
    "pagina_titulo": "Hoteles ***** GL"
   },
   {
-   "titulo": "VILLTAK La Plaza",
-   "lat": 36.510844554127274,
-   "lon": -4.88520411085271,
-   "articulo": "8063",
-   "direccion": "Hotel ***** Plaza Puente de Ronda, 1 - 29601 Marbella",
-   "etiqueta": "Hoteles *****",
-   "imagen": "https://turismo.marbella.es/images/media/articles/vive/alojamientos/hoteles-5e/villtakhotels__hotel_one.jpg",
-   "seccion": "vive",
-   "categoria": "alojamientos",
-   "pagina": "/vive/alojamientos/hoteles-5e.html",
-   "pagina_titulo": "Hoteles *****"
-  },
-  {
    "titulo": "ME Marbella Meliá",
    "lat": 36.494966,
    "lon": -4.94715,
@@ -5643,17 +5643,17 @@
    "pagina_titulo": "Hoteles *****"
   },
   {
-   "titulo": "VILLTAK La Maison Hotel",
-   "lat": 36.51141412822296,
-   "lon": -4.885368872953924,
-   "articulo": "8062",
-   "direccion": "C/ Ancha, 9, 29601 Marbella.",
-   "etiqueta": "Hoteles ****",
-   "imagen": "https://turismo.marbella.es/images/media/articles/vive/alojamientos/hoteles-4e/villtak hotel .jpg",
+   "titulo": "1912 Collection - Santo Cristo",
+   "lat": 36.510844554127274,
+   "lon": -4.88520411085271,
+   "articulo": "8063",
+   "direccion": "Hotel ***** Plaza Puente de Ronda, 1 - 29601 Marbella",
+   "etiqueta": "Hoteles *****",
+   "imagen": "https://turismo.marbella.es/images/media/articles/vive/alojamientos/hoteles-5e/villtakhotels__hotel_one.jpg",
    "seccion": "vive",
    "categoria": "alojamientos",
-   "pagina": "/vive/alojamientos/hoteles-4e.html",
-   "pagina_titulo": "Hoteles ****"
+   "pagina": "/vive/alojamientos/hoteles-5e.html",
+   "pagina_titulo": "Hoteles *****"
   },
   {
    "titulo": "Senator Marbella Spa",
@@ -5786,19 +5786,6 @@
    "pagina_titulo": "Hoteles ****"
   },
   {
-   "titulo": "El Castillo",
-   "lat": 36.51049072562488,
-   "lon": -4.8836084020509265,
-   "articulo": "4359",
-   "direccion": "Hotel **** Plaza San Bernabé, 2 - 29601 Marbella",
-   "etiqueta": "Hoteles ****",
-   "imagen": "https://turismo.marbella.es/images/media/articles/vive/alojamientos/hoteles-4e/4359_el-castillo_introfull.jpg",
-   "seccion": "vive",
-   "categoria": "alojamientos",
-   "pagina": "/vive/alojamientos/hoteles-4e.html",
-   "pagina_titulo": "Hoteles ****"
-  },
-  {
    "titulo": "Club Med Magna Marbella",
    "lat": 36.52564667458285,
    "lon": -4.893220432193927,
@@ -5884,6 +5871,32 @@
    "direccion": "Hotel **** A-7 Km 192 - 29604 Marbella",
    "etiqueta": "Hoteles ****",
    "imagen": "https://turismo.marbella.es/images/media/articles/vive/alojamientos/hoteles-4e/77_roc-marbella-park_introfull.jpg",
+   "seccion": "vive",
+   "categoria": "alojamientos",
+   "pagina": "/vive/alojamientos/hoteles-4e.html",
+   "pagina_titulo": "Hoteles ****"
+  },
+  {
+   "titulo": "1912 Collection - Maison Ardois",
+   "lat": 36.51141412822296,
+   "lon": -4.885368872953924,
+   "articulo": "8062",
+   "direccion": "C/ Ancha, 9 - 29601 Marbella",
+   "etiqueta": "Hoteles ****",
+   "imagen": "https://turismo.marbella.es/images/media/articles/vive/alojamientos/hoteles-4e/villtak hotel .jpg",
+   "seccion": "vive",
+   "categoria": "alojamientos",
+   "pagina": "/vive/alojamientos/hoteles-4e.html",
+   "pagina_titulo": "Hoteles ****"
+  },
+  {
+   "titulo": "1912 Collection - El Castillo",
+   "lat": 36.51049072562488,
+   "lon": -4.8836084020509265,
+   "articulo": "4359",
+   "direccion": "Hotel **** Plaza San Bernabé, 2 - 29601 Marbella",
+   "etiqueta": "Hoteles ****",
+   "imagen": "https://turismo.marbella.es/images/media/articles/vive/alojamientos/hoteles-4e/4359_el-castillo_introfull.jpg",
    "seccion": "vive",
    "categoria": "alojamientos",
    "pagina": "/vive/alojamientos/hoteles-4e.html",
@@ -10570,11 +10583,11 @@
    "pagina_titulo": "Restaurantes destacados"
   },
   {
-   "titulo": "Tango Argentinian Grill",
+   "titulo": "Tango Steakhouse",
    "lat": 36.48853277814216,
    "lon": -4.952090506413036,
    "articulo": "5785",
-   "direccion": "Espectáculo Av. Julio Iglesias s/n 29660 Puerto Banús",
+   "direccion": "Espectáculo Av. Julio Iglesias s/n 29660 - Puerto Banús",
    "etiqueta": "Restaurantes destacados",
    "imagen": "https://turismo.marbella.es/images/media/articles/vive/ocio/restaurantes-con-espectaculo/5785_tango-argentinian-grill_introfull.jpg",
    "seccion": "vive",
@@ -10986,13 +10999,13 @@
    "pagina_titulo": "Restaurantes destacados"
   },
   {
-   "titulo": "LOV Olivia Valere",
+   "titulo": "LOV Marbella",
    "lat": 36.50493,
    "lon": -4.940895,
    "articulo": "6079",
    "direccion": "Espectáculo Ctra. de Istán, km 0,8 - 29602 Marbella",
    "etiqueta": "Restaurantes destacados",
-   "imagen": "https://turismo.marbella.es/images/media/articles/vive/gastronomia/restaurantes-gran-capacidad/6079_lov-olivia-valere_introfull.jpg",
+   "imagen": "https://turismo.marbella.es/images/media/articles/vive/gastronomia/restaurantes-gran-capacidad/lov_copy.jpg",
    "seccion": "vive",
    "categoria": "gastronomia",
    "pagina": "/vive/gastronomia/restaurantes-destacados.html",
@@ -12474,7 +12487,7 @@
    "articulo": "2514",
    "direccion": "Urbanización Villa Parra Palomeras, 90D, 29602 Marbella",
    "etiqueta": "Chiringuitos",
-   "imagen": "https://turismo.marbella.es/images/media/articles/vive/gastronomia/chiringuitos/2514_auea-playa_introfull.jpg",
+   "imagen": "https://turismo.marbella.es/images/media/articles/vive/gastronomia/chiringuitos/la_perla_nueva_imagen_copy_copy.jpg",
    "seccion": "vive",
    "categoria": "gastronomia",
    "pagina": "/vive/gastronomia/chiringuitos.html",
@@ -12539,7 +12552,7 @@
    "articulo": "8186",
    "direccion": "Puerto deportivo de Marbella, Kokonga Beach, 29602 Marbella",
    "etiqueta": "Chiringuitos",
-   "imagen": "https://turismo.marbella.es/images/media/articles/agenda/kokonga.jpg",
+   "imagen": "https://turismo.marbella.es/images/media/articles/vive/gastronomia/chiringuitos/kokongabeach.jpg",
    "seccion": "vive",
    "categoria": "gastronomia",
    "pagina": "/vive/gastronomia/chiringuitos.html",
@@ -14095,7 +14108,7 @@
    "distintivos_web": [
     "Admite mascotas"
    ],
-   "longitud_m": 1919
+   "longitud_m": 2051
   },
   {
    "titulo": "Río Verde",
@@ -14113,7 +14126,7 @@
    "distintivos_web": [
     "Q de calidad"
    ],
-   "longitud_m": 1745
+   "longitud_m": 1821
   },
   {
    "titulo": "Real de Zaragoza",
@@ -14132,7 +14145,7 @@
     "Q de calidad",
     "Baño asistido"
    ],
-   "longitud_m": 2324
+   "longitud_m": 2423
   },
   {
    "titulo": "Puerto Banús - Levante",
@@ -14148,7 +14161,7 @@
    "pagina_titulo": "Playas",
    "ficha_url": "https://turismo.marbella.es/vive/mar/playas/puerto-banus.html",
    "distintivos_web": [],
-   "longitud_m": 2994
+   "longitud_m": 3108
   },
   {
    "titulo": "Nueva Andalucía",
@@ -14170,7 +14183,7 @@
     "Moragas",
     "Baño asistido"
    ],
-   "longitud_m": 2495
+   "longitud_m": 2614
   },
   {
    "titulo": "Nagüeles",
@@ -14189,7 +14202,7 @@
     "Bandera azul",
     "Q de calidad"
    ],
-   "longitud_m": 2464
+   "longitud_m": 2591
   },
   {
    "titulo": "Linda Vista",
@@ -14205,7 +14218,7 @@
    "pagina_titulo": "Playas",
    "ficha_url": "https://turismo.marbella.es/vive/mar/playas/linda-vista.html",
    "distintivos_web": [],
-   "longitud_m": 1637
+   "longitud_m": 1689
   },
   {
    "titulo": "Las Chapas",
@@ -14223,7 +14236,7 @@
    "distintivos_web": [
     "Moragas"
    ],
-   "longitud_m": 2037
+   "longitud_m": 2122
   },
   {
    "titulo": "Las Cañas",
@@ -14239,7 +14252,7 @@
    "pagina_titulo": "Playas",
    "ficha_url": "https://turismo.marbella.es/vive/mar/playas/las-canas.html",
    "distintivos_web": [],
-   "longitud_m": 1648
+   "longitud_m": 1701
   },
   {
    "titulo": "Las Adelfas - Los Monteros",
@@ -14258,7 +14271,7 @@
     "Bandera azul",
     "Q de calidad"
    ],
-   "longitud_m": 1612
+   "longitud_m": 1701
   },
   {
    "titulo": "La Víbora",
@@ -14277,7 +14290,7 @@
     "Q de calidad",
     "Moragas"
    ],
-   "longitud_m": 1485
+   "longitud_m": 1537
   },
   {
    "titulo": "La Venus",
@@ -14296,7 +14309,7 @@
     "Bandera azul",
     "Q de calidad"
    ],
-   "longitud_m": 2202
+   "longitud_m": 2331
   },
   {
    "titulo": "La Salida",
@@ -14317,7 +14330,7 @@
     "Baño asistido",
     "accesibilidad"
    ],
-   "longitud_m": 1763
+   "longitud_m": 1871
   },
   {
    "titulo": "La Fontanilla",
@@ -14337,7 +14350,7 @@
     "Q de calidad",
     "Baño asistido"
    ],
-   "longitud_m": 2633
+   "longitud_m": 2795
   },
   {
    "titulo": "La Bajadilla",
@@ -14358,7 +14371,7 @@
     "Accesible",
     "Baño asistido"
    ],
-   "longitud_m": 2633
+   "longitud_m": 2756
   },
   {
    "titulo": "Guadalmina",
@@ -14377,7 +14390,7 @@
     "Bandera azul",
     "Q de calidad"
    ],
-   "longitud_m": 2762
+   "longitud_m": 2837
   },
   {
    "titulo": "El Realejo",
@@ -14395,7 +14408,7 @@
    "distintivos_web": [
     "Q de calidad"
    ],
-   "longitud_m": 1430
+   "longitud_m": 1477
   },
   {
    "titulo": "El Pinillo",
@@ -14413,7 +14426,7 @@
    "distintivos_web": [
     "Admite mascotas"
    ],
-   "longitud_m": 3873
+   "longitud_m": 4001
   },
   {
    "titulo": "El Faro",
@@ -14434,7 +14447,7 @@
     "Accesible",
     "Baño asistido"
    ],
-   "longitud_m": 2986
+   "longitud_m": 3108
   },
   {
    "titulo": "El Cable",
@@ -14454,7 +14467,7 @@
     "Q de calidad",
     "Moragas"
    ],
-   "longitud_m": 2326
+   "longitud_m": 2435
   },
   {
    "titulo": "El Ancón",
@@ -14470,7 +14483,7 @@
    "pagina_titulo": "Playas",
    "ficha_url": "https://turismo.marbella.es/vive/mar/playas/el-ancon.html",
    "distintivos_web": [],
-   "longitud_m": 1858
+   "longitud_m": 1916
   },
   {
    "titulo": "El Alicate",
@@ -14486,7 +14499,7 @@
    "pagina_titulo": "Playas",
    "ficha_url": "https://turismo.marbella.es/vive/mar/playas/el-alicate.html",
    "distintivos_web": [],
-   "longitud_m": 1526
+   "longitud_m": 1592
   },
   {
    "titulo": "Cortijo Blanco",
@@ -14504,7 +14517,7 @@
    "distintivos_web": [
     "Admite mascotas"
    ],
-   "longitud_m": 1946
+   "longitud_m": 2027
   },
   {
    "titulo": "Casablanca",
@@ -14523,7 +14536,7 @@
     "Bandera azul",
     "Q de calidad"
    ],
-   "longitud_m": 3032
+   "longitud_m": 3121
   },
   {
    "titulo": "Calahonda",
@@ -14539,7 +14552,7 @@
    "pagina_titulo": "Playas",
    "ficha_url": "https://turismo.marbella.es/vive/mar/playas/calahonda.html",
    "distintivos_web": [],
-   "longitud_m": 1235
+   "longitud_m": 1306
   },
   {
    "titulo": "Artola / Cabopino",
@@ -14555,7 +14568,7 @@
    "pagina_titulo": "Playas",
    "ficha_url": "https://turismo.marbella.es/vive/mar/playas/calahonda-2.html",
    "distintivos_web": [],
-   "longitud_m": 1182
+   "longitud_m": 1330
   },
   {
    "titulo": "Puerto Virgen del Carmen (Puerto deportivo de Marbella)",
@@ -14792,11 +14805,11 @@
    "pagina_titulo": "Clubs de playa"
   },
   {
-   "titulo": "Beach Club & Restaurant Marbella - The Point",
+   "titulo": "Beach Club & Restaurant Marbella I The Point",
    "lat": 36.507247,
    "lon": -4.855881,
    "articulo": "2501",
-   "direccion": "Carretera A-7, Km 184,5, 29603 Marbella (Málaga), Playa del Pinillo.",
+   "direccion": "Carretera A-7, Km 184,5, 29603 Marbella (Málaga), Playa del Pinillo",
    "etiqueta": "Clubs de playa",
    "imagen": "https://turismo.marbella.es/images/media/articles/vive/mar/clubs-de-playa/2501_the-point_introfull.jpg",
    "seccion": "vive",
@@ -15121,9 +15134,9 @@
    "lat": 36.504299,
    "lon": -4.978669,
    "articulo": "596",
-   "direccion": "Poligono Industrial Nueva Campana, no 87, 29660 Nueva Andalucia, Marbella",
+   "direccion": "Polígono Industrial Nueva Campana, número 8, 29660 Nueva Andalucia - Marbella",
    "etiqueta": "Cicloturismo",
-   "imagen": "https://turismo.marbella.es/images/media/articles/vive/naturaleza/cicloturismo-2/596_marbella-rent-a-bike_introfull.jpg",
+   "imagen": "https://turismo.marbella.es/images/media/articles/vive/naturaleza/cicloturismo-2/mrb_05_servicio_entrega_bicicletas.jpg",
    "seccion": "vive",
    "categoria": "naturaleza",
    "pagina": "/vive/naturaleza/cicloturismo-2.html",

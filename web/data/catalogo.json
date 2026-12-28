@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-07",
+ "generado": "2026-12-28",
  "grupos": [
   {
    "id": "mar",
@@ -498,7 +498,7 @@
      "id": "hoteles",
      "titulo": "Hoteles",
      "icono": null,
-     "n": 149,
+     "n": 148,
      "sin_ubicacion": 0,
      "geometria": "punto",
      "fuente": null,
@@ -559,7 +559,7 @@
      "id": "hoteles_4",
      "titulo": "Hoteles ****",
      "icono": "hoteles_4",
-     "n": 29,
+     "n": 28,
      "sin_ubicacion": 0,
      "geometria": "punto",
      "fuente": "turismo.marbella.es; Registro de Turismo de Andalucía (OpenRTA)",
@@ -2262,7 +2262,7 @@
      "id": "alquiler_barcos",
      "titulo": "Alquiler de barcos",
      "icono": "alquiler_barcos",
-     "n": 38,
+     "n": 39,
      "sin_ubicacion": 0,
      "geometria": "punto",
      "fuente": "turismo.marbella.es",
@@ -2273,7 +2273,7 @@
      "web": [
       "https://turismo.marbella.es/servicios/servicios-turisticos/alquiler-de-barcos.html"
      ],
-     "n_web": 38,
+     "n_web": 39,
      "padre": null,
      "complementaria": false,
      "agrupa": false,

@@ -1,6 +1,6 @@
 # Cobertura de la web de turismo en el visor
 
-Generado el 2026-12-07 a partir de 1601 entradas de turismo.marbella.es (1507 recursos distintos).
+Generado el 2026-12-28 a partir de 1602 entradas de turismo.marbella.es (1508 recursos distintos).
 
 | Página de la web | Recursos | Capa · subcapa del visor | Sin ubicación |
 |---|---:|---|---:|
@@ -28,7 +28,7 @@ Generado el 2026-12-07 a partir de 1601 entradas de turismo.marbella.es (1507 re
 | /servicios/servicios-turisticos/agencias-de-viajes.html | 30 | Servicios turísticos · Agencias de viajes | 1 |
 | /servicios/servicios-turisticos/alquiler-de-autobuses.html | 2 | Servicios turísticos · Alquiler de autobuses |  |
 | /servicios/servicios-turisticos/alquiler-de-aviones-y-helicopteros.html | 2 | Servicios turísticos · Alquiler aéreo | 1 |
-| /servicios/servicios-turisticos/alquiler-de-barcos.html | 38 | Servicios turísticos · Alquiler de barcos |  |
+| /servicios/servicios-turisticos/alquiler-de-barcos.html | 39 | Servicios turísticos · Alquiler de barcos |  |
 | /servicios/servicios-turisticos/alquiler-de-coches.html | 40 | Servicios turísticos · Alquiler de coches |  |
 | /servicios/servicios-turisticos/consigna-equipajes.html | 8 | Servicios turísticos · Consigna de equipajes | 2 |
 | /servicios/servicios-turisticos/experiencias-en-marbella.html | 36 | Servicios turísticos · Experiencias | 9 |
